@@ -1,0 +1,30 @@
+# BankSaathi demo knowledge base. General information only, not a real bank's policy.
+# Each section starts with "## Title". "Keywords:" lines help search in Hindi and Hinglish.
+
+## UPI transaction basics
+Keywords: upi kya hai, यूपीआई, limit, vpa, upi id, qr, paise bhejna, पैसे भेजना, how upi works
+UPI (Unified Payments Interface) moves money instantly between bank accounts using a UPI ID, phone number or QR code. It works 24x7. You enter your UPI PIN only inside your own UPI app to SEND money or check balance. You never need a PIN or OTP to RECEIVE money. Check the receiver name before paying. Each successful or failed payment has a transaction reference ID in the app's history. Transaction limits vary by bank and payment type.
+
+## Failed UPI transactions
+Keywords: failed payment, fail ho gaya, paise kat gaye, पैसे कट गए, भुगतान विफल, money debited, receiver ko paise nahi mile, पैसे नहीं मिले
+If a UPI payment fails but money was debited, it is normally reversed automatically to your account. Do not pay again until you have checked the status in your UPI app and bank statement. Note the transaction reference ID and date. If the money is not reversed within the expected timeline, raise a complaint in your UPI app or with your bank. A payment shown as successful where the receiver says money has not arrived should be checked with the receiver's bank statement, then reported.
+
+## Pending transactions
+Keywords: pending, atka hua, अटका, लंबित, processing, पेंडिंग
+A pending UPI transaction has no final result yet; it may later succeed or fail. Do not repeat the payment while it is pending, because you could pay twice. Check the status again after some time in your UPI app. If it stays pending, raise a complaint with the transaction reference ID.
+
+## Refund and reversal timelines
+Keywords: refund, reversal, kab milega, कब मिलेगा, रिफंड, वापस, how long, kitne din, कितने दिन, compensation
+Under RBI's turnaround time framework for failed transactions (circular of September 2019), where T is the transaction date: for a UPI transfer to a person where your account is debited but the beneficiary is not credited, auto-reversal is due by T+1 day. For a UPI payment to a merchant where your account is debited but the merchant gets no confirmation, auto-reversal is due within T+5 days. Delays beyond these limits attract compensation of Rs 100 per day, subject to the framework's conditions. These are rules for eligible failed transactions, not a guarantee for any particular case. Refunds for cancelled orders depend on the merchant.
+
+## Account security guidance
+Keywords: otp, pin, password, cvv, fraud, scam, safe, सुरक्षा, धोखा, phishing, link, suraksha
+Never share your OTP, UPI PIN, ATM PIN, password or CVV with anyone, including people claiming to be from your bank. Do not click unknown links or install screen-sharing apps on a caller's request. Entering your UPI PIN always means money goes out. If you suspect fraud, contact your bank immediately through its official number, block your card or UPI, and report to the National Cyber Crime Helpline 1930 or cybercrime.gov.in.
+
+## Debit card blocking
+Keywords: block card, lost card, stolen, card kho gaya, कार्ड खो गया, कार्ड ब्लॉक, चोरी, atm card
+If your debit card is lost, stolen or misused, block it immediately. Use your bank's official mobile app or net banking (usually under Cards, then Block or Hotlist), or call the official customer care number printed on your passbook, statement or the bank's website. Ask for a confirmation or reference number. BankSaathi is a demo and cannot block a real card.
+
+## Complaint registration process
+Keywords: complaint, shikayat, शिकायत, register, raise, ombudsman, escalate, dispute
+To complain, keep the transaction reference ID, date and a short description ready. First raise it in your UPI app or with your bank. If it is not resolved within 30 days, you can approach the RBI Ombudsman at cms.rbi.org.in. In this BankSaathi demo you can register a mock complaint; you get a reference like CMP1001, which is stored only in this demo app and is not sent to any bank.
